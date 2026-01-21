@@ -1,0 +1,36 @@
+.doordash{
+    padding: min(5em, 3vw);
+    min-width: 100%;
+    height: auto;
+    background-color: rgb(8, 8, 8);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 6rem;
+}
+.imgDoorDash{
+    width: min(480px, 80%);
+    height: auto;
+    padding: 2% 0;
+}
+.imgDoorDash img{
+    width: 100%;
+    height: 100%;
+    will-change: auto;
+    border-radius: 3vw;
+}
+.descDoorDash{
+    color: #ff7601;
+}
+.descDoorDash h2{
+    font-size: min(5vw, 4rem);
+}
+.descDoorDash h2 span{
+    color: #e60a0a
+}
+@media screen and (max-width: 292px) {
+    .doordash{
+       gap: 2rem; 
+    }
+}

@@ -1,0 +1,68 @@
+.menu-2{
+    height: auto;
+    padding: min(3em, 5vw)
+}
+.menu-2 h1{
+    text-align: center;
+    font-weight: 700;
+    font-style: italic;
+}
+.menu-2 ul{
+    display: flex;
+    flex-direction: row;
+    gap: 1.5rem;
+    justify-content: space-between;
+}
+.menuType h2{
+    font-weight: 400;
+}
+.carousel{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden; 
+    height: 90vh; 
+    position: relative;
+    gap: 1em;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+.group { 
+    flex-shrink: 0;
+    display: flex; 
+    gap: 1em;
+    flex-direction: column;
+    animation: spin 20s linear infinite; 
+}
+.menuItem{
+    display: flex;
+    gap: 0.8rem;
+    padding: min(2em, 6vw);
+    flex-direction: column;
+    background: #070707;
+    border-radius: min(1.5rem, 80%);
+    height: 100%;
+    color: #ff7601;
+}
+.menuItem img{
+    max-width: 100%;
+    border-radius: min(1.2rem, 75%);
+}
+.menuItem h3 span{
+    color: #f3a20c;
+}
+
+@media(max-width: 1109px){
+    .menu-2 ul{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .menuItem h3{
+        font-size: clamp(0.5rem, 5vw, 1.6rem);
+    }
+}
+
+@keyframes spin{
+    from{ transform: translateY(0); }
+    to{ transform: translateY(-100%); }
+}
